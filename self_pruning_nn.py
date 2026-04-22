@@ -4,7 +4,7 @@ Self-Pruning Neural Network for CIFAR-10 Classification
 Implements a feed-forward network with learnable gate parameters
 that encourage weight sparsity via L1 regularization during training.
 
-Author: AI Engineering Candidate
+Author: Harnoor Kaur
 Task  : Tredence Analytics – AI Engineer Intern Case Study
 
 Root-cause fixes in this version (v3):
